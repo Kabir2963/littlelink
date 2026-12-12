@@ -2,64 +2,57 @@
 * LittleLink Button Styles
 * https://littlelink.io
 * Free to use under the MIT license
-* http://www.opensource.org/licenses/mit-license.php
 */
 
-/* Brand Button Base Styles
-–––––––––––––––––––––––––––––––––––––––––––––––––– */
-/* Only include brand-specific button styling here.
-   The color/background/border plumbing lives in style.css. */
-.button,button {
-	transition:filter 0.2s ease,transform 0.2s ease;
+.button,
+button {
+  transition: filter 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-/* Global Button Hover Effect
-–––––––––––––––––––––––––––––––––––––––––––––––––– */
-.button:hover,button:hover {
-	filter:brightness(90%);
-	transform:translateY(-1px);
-}
-
-/* Button Icons
-–––––––––––––––––––––––––––––––––––––––––––––––––– */
 .icon {
-	filter:var(--icon-filter,none);
+  filter: var(--icon-filter, none);
 }
 
-/* Brand-Specific Styles
-–––––––––––––––––––––––––––––––––––––––––––––––––– */
-
-/* Default */
-.button.button-default {
-	--button-text:#ffffff;
-	--button-background:#2457F5;
-	--button-border:1px solid #ffffff;
+/* ---------- Black & Green theme ---------- */
+html,
+html.theme-dark,
+html.theme-auto,
+body {
+  background: #000000 !important;
+  color: #ffffff;
 }
 
-/* My website */
-.button-my-website {
-    --button-text: #ffffff;
-    --button-background: #000000;
-    --button-border: 1px solid #FFFFFF;
+/* All buttons: dark with green outline and offset shadow */
+nav.button-stack a.button {
+  --button-text: #ffffff;
+  --button-background: #0a120d;
+  --button-border: 2px solid #2ee57f;
+  background-color: #0a120d !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  border: 2px solid #2ee57f !important;
+  border-radius: 14px;
+  font-weight: 800;
+  box-shadow: 5px 5px 0 #1a9c52;
 }
 
-/* Artstation */
-.button-artstation {
-    --button-text: #ffffff;
-    --button-background: #000000;
-    --button-border: 1px solid #FFFFFF;
+/* My Website: solid green with dark text */
+nav.button-stack a.button.button-default,
+nav.button-stack a.button.button-my-website,
+nav.button-stack a.button:first-child {
+  --button-text: #04130a;
+  --button-background: #2ee57f;
+  background-color: #2ee57f !important;
+  color: #04130a !important;
 }
 
-/* Linkedin */
-.button-linkedin {
-    --button-text: #ffffff;
-    --button-background: #000000;
-    --button-border: 1px solid #FFFFFF;
+nav.button-stack a.button:first-child .icon {
+  filter: brightness(0);
 }
 
-/* Youtube */
-.button-youtube {
-    --button-text: #ffffff;
-    --button-background: #000000;
-    --button-border: 1px solid #FFFFFF;
+/* Hover: button "presses" into its shadow */
+nav.button-stack a.button:hover {
+  filter: none;
+  transform: translate(2px, 2px);
+  box-shadow: 3px 3px 0 #1a9c52;
 }
