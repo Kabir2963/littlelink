@@ -22,37 +22,23 @@ body {
   color: #ffffff;
 }
 
-/* All buttons: dark with green outline and offset shadow */
+/* All buttons: identical dark style with green outline and offset shadow */
 nav.button-stack a.button {
   --button-text: #ffffff;
   --button-background: #0a120d;
-  --button-border: 2px solid #2ee57f;
+  --button-border: 2px solid #1F8A1F;
   background-color: #0a120d !important;
   background-image: none !important;
   color: #ffffff !important;
-  border: 2px solid #2ee57f !important;
+  border: 2px solid #1F8A1F !important;
   border-radius: 14px;
   font-weight: 800;
-  box-shadow: 5px 5px 0 #1a9c52;
-}
-
-/* My Website: solid green with dark text */
-nav.button-stack a.button.button-default,
-nav.button-stack a.button.button-my-website,
-nav.button-stack a.button:first-child {
-  --button-text: #04130a;
-  --button-background: #2ee57f;
-  background-color: #2ee57f !important;
-  color: #04130a !important;
-}
-
-nav.button-stack a.button:first-child .icon {
-  filter: brightness(0);
+  box-shadow: 5px 5px 0 #145c14;
 }
 
 /* Hover: button "presses" into its shadow */
 nav.button-stack a.button:hover {
   filter: none;
   transform: translate(2px, 2px);
-  box-shadow: 3px 3px 0 #1a9c52;
+  box-shadow: 3px 3px 0 #145c14;
 }
